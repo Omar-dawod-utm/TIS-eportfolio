@@ -1,7 +1,7 @@
 # Assignment 2: Webinar & Poster
 
-**Talk title:** From Developer to CEO: The Perfect Blend of Technology and Business
-**Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (UTM lecturer, founder and CEO of AR Mechatronics PLT)
+- **Talk title:** From Developer to CEO: The Perfect Blend of Technology and Business
+- **Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (UTM lecturer, founder and CEO of AR Mechatronics PLT)
 
 Our group (Group 6) attended this industry talk as part of SECP1513 and designed a poster that summarizes it.
 
@@ -17,7 +17,9 @@ The speaker explained how a technology professional can move from a developer mi
 I was part of Task 2 with two other group members. We wrote the main content of the poster, including the developer vs CEO comparison, the customer trust points, and the reflection section.
 
 ## Poster
-[View the poster (PDF)](poster.pdf)
+![Poster](poster.png)
+
+[Download the poster (PDF)](poster.pdf)
 
 ## Reflection
 
