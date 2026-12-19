@@ -18,7 +18,7 @@ I was part of Task 2 with two other group members. We wrote the main content of 
 
 ## Poster
 [View the poster (PDF)](poster.pdf)
-# Assignment 2: Webinar & Poster
+
 
 **Talk title:** From Developer to CEO: The Perfect Blend of Technology and Business
 **Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (UTM lecturer, founder and CEO of AR Mechatronics PLT)
