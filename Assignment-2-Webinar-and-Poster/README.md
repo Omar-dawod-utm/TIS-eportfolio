@@ -17,9 +17,9 @@ The speaker explained how a technology professional can move from a developer mi
 I was part of Task 2 with two other group members. We wrote the main content of the poster, including the developer vs CEO comparison, the customer trust points, and the reflection section.
 
 ## Poster
-![Poster](poster.png)
+![Poster](poster.jpeg)
 
-[Download the poster (PDF)](poster.pdf)
+[Download the poster (PDF)](poster%20.%20pdf.pdf)
 
 ## Reflection
 
