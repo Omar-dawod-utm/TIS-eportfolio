@@ -4,7 +4,6 @@ Our group (Group 6) took part in the NALI visit and produced an AI video as part
 
 ## Links
 - [AI Video (Google Drive)](https://drive.google.com/file/d/167iQ87-PWb8nOzpTWGw4GGNnDyBtJ3Qz/view?usp=drivesdk)
-- [Assignment 1 Folder (Google Drive)](https://drive.google.com/drive/folders/13_UbkOPd6SK7veuuZclZUktSiV6AbkXM)
 
 ## My Contribution
 I worked with my group members on planning and preparing the video, and I helped with gathering content and reviewing the final result before submission.
