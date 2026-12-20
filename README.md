@@ -12,7 +12,7 @@ SECP1513 Technology and Information System e-portfolio by Omar Dawod, Computer N
 | 2 | Webinar & Poster | ✅ Completed | [Open](Assignment-2-Webinar-and-Poster) |
 | 3 | Academic Report | ⏳ Coming soon | - |
 | 4 | Newsletter | ✅ Completed | [Open](Assignment-4-Newsletter) |
-| 5 | PC Assemble Lab | ⏳ Coming soon | - |
+| 5 | PC Assemble Lab | ✅ Completed | [Open](PC-Assemble-Lab) |
 | 6 | Design Thinking Project | ⏳ Coming soon | - |
 
 ## 🔗 Links
