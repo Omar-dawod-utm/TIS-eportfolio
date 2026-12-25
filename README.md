@@ -10,7 +10,7 @@ SECP1513 Technology and Information System e-portfolio by Omar Dawod, Computer N
 |---|---|---|---|
 | 1 | Visit NALI & AI Video | ✅ Completed | [Open](Assignment-1-Visit-and-AI-Video) |
 | 2 | Webinar & Poster | ✅ Completed | [Open](Assignment-2-Webinar-and-Poster) |
-| 3 | Academic Report | ⏳ Coming soon | - |
+| 3 | Academic Report | ✅ Completed | [Open](Assignment-3-Academic-Report) |
 | 4 | Newsletter | ✅ Completed | [Open](Assignment-4-Newsletter) |
 | 5 | PC Assemble Lab | ✅ Completed | [Open](PC-Assemble-Lab) |
 | 6 | Design Thinking Project | ⏳ Coming soon | - |
