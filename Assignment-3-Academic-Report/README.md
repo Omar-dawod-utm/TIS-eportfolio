@@ -33,10 +33,6 @@ Finally, the speaker explained that building a prototype is one thing, but makin
 
 ## The Report
 
-![Report page 2](report-page-2.png)
-
-![Report page 3](report-page-3.png)
-
 [Download the full report (PDF)](report.pdf)
 
 ## Reflection
